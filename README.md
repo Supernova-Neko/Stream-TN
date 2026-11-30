@@ -12,7 +12,8 @@
   English | <a href="README_zh.md">简体中文</a><br>
   <a href="assets/StreamTN_paper.pdf">Paper</a> ·
   <a href="https://supernova-neko.github.io/Stream-TN/">Demo Page</a> ·
-  <a href="https://huggingface.co/starstarcat/StreamTN">Hugging Face</a>
+  <a href="https://huggingface.co/starstarcat/StreamTN">Hugging Face</a> ·
+  <a href="https://huggingface.co/collections/starstarcat/streamtn">HF Collection</a>
 </p>
 
 StreamTN is a lightweight Chinese streaming text normalization (TN) model for LLM-centered spoken dialogue systems. It sits between the upstream LLM and the downstream TTS module, converting partial LLM output into TTS-readable Chinese text without waiting for the complete response.

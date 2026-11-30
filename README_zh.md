@@ -12,7 +12,8 @@
   <a href="README.md">English</a> | 简体中文<br>
   <a href="assets/StreamTN_paper.pdf">论文</a> ·
   <a href="https://supernova-neko.github.io/Stream-TN/">Demo 页面</a> ·
-  <a href="https://huggingface.co/starstarcat/StreamTN">Hugging Face</a>
+  <a href="https://huggingface.co/starstarcat/StreamTN">Hugging Face</a> ·
+  <a href="https://huggingface.co/collections/starstarcat/streamtn">HF 合集</a>
 </p>
 
 StreamTN 是面向以大语言模型为中心的口语对话系统的轻量级中文流式文本正则化（Text Normalization, TN）模型。它位于上游 LLM 与下游 TTS 模块之间，将 LLM 逐步输出的部分文本转换为可供 TTS 合成的中文文本，无需等待整句生成完毕。
